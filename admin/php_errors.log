@@ -1,0 +1,19 @@
+[13-Jan-2026 07:18:12 Europe/Berlin] PHP Warning:  Undefined global variable $_SESSION in C:\xampp\htdocs\WebBuilders\news_website_admin\admin\includes\header.php on line 5
+[13-Jan-2026 07:18:12 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\WebBuilders\news_website_admin\admin\includes\header.php on line 5
+[13-Jan-2026 07:18:12 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\WebBuilders\news_website_admin\admin\includes\header.php on line 5
+[13-Jan-2026 07:18:12 Europe/Berlin] PHP Warning:  Undefined global variable $_SESSION in C:\xampp\htdocs\WebBuilders\news_website_admin\admin\includes\header.php on line 10
+[13-Jan-2026 07:18:12 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\WebBuilders\news_website_admin\admin\includes\header.php on line 10
+[13-Jan-2026 07:18:12 Europe/Berlin] PHP Deprecated:  substr(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\WebBuilders\news_website_admin\admin\includes\header.php on line 10
+[13-Jan-2026 07:18:12 Europe/Berlin] PHP Warning:  Undefined variable $db in C:\xampp\htdocs\WebBuilders\news_website_admin\admin\add_news.php on line 337
+[13-Jan-2026 07:18:12 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in C:\xampp\htdocs\WebBuilders\news_website_admin\admin\add_news.php:337
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\WebBuilders\news_website_admin\admin\add_news.php on line 337
+[13-Jan-2026 07:18:47 Europe/Berlin] PHP Warning:  Undefined variable $db in C:\xampp\htdocs\WebBuilders\news_website_admin\admin\add_news.php on line 339
+[13-Jan-2026 07:18:47 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in C:\xampp\htdocs\WebBuilders\news_website_admin\admin\add_news.php:339
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\WebBuilders\news_website_admin\admin\add_news.php on line 339
+[13-Jan-2026 07:19:25 Europe/Berlin] PHP Warning:  Undefined variable $pageTitle in C:\xampp\htdocs\WebBuilders\news_website_admin\admin\add_news.php on line 347
+[13-Jan-2026 07:19:25 Europe/Berlin] PHP Warning:  Undefined variable $message in C:\xampp\htdocs\WebBuilders\news_website_admin\admin\add_news.php on line 1924
+[13-Jan-2026 07:19:25 Europe/Berlin] PHP Warning:  Undefined variable $jsCategoriesData in C:\xampp\htdocs\WebBuilders\news_website_admin\admin\add_news.php on line 2835

@@ -1,0 +1,15 @@
+# Hide .php extension
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /WebBuilders/webmedia-admin/admin/
+    
+    # Remove .php extension from URLs
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^([^\.]+)$ $1.php [NC,L]
+    
+    # Redirect .php files to non-.php version
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteCond %{THE_REQUEST} ^[A-Z]+\s+([^.]+)\.php [NC]
+    RewriteRule ^([^.]+)\.php$ $1 [R=301,L]
+</IfModule>
